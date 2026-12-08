@@ -34,7 +34,7 @@ When I'm not leading the engineering team, I contribute to open-source infrastru
 
 ### 📢 Updates
 
-- **[2026-12-04]** Cangkrukan AI KLAS Desember 2026: [alfiyansys.github.io/klas-cangkruk-261205/](https://alfiyansys.github.io/klas-cangkruk-261205)
+- **[2026-12-05]** Cangkrukan AI KLAS Desember 2026: [alfiyansys.github.io/klas-cangkruk-261205/](https://alfiyansys.github.io/klas-cangkruk-261205)
 - **[2026-06-14]** Materi Himit X-Link 2026: [alfiyansys.github.io/himit-xlink-2026](https://alfiyansys.github.io/himit-xlink-2026/)
 
 ---
